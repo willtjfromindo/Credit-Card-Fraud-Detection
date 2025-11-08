@@ -1,0 +1,7 @@
+TODO:
+- Try ensemble methods
+- Maybe add more features?
+- Check if there's data leakage
+- Compare all models side by side
+- LightGBM seems to work best so far
+
